@@ -9,11 +9,13 @@
 <body>
   <header>
     <h1>Brew & Bean</h1>
-    <nav>
+        <nav>
       <a href="#menu">Menu</a>
       <a href="#order">Order</a>
+      <a href="#reserve">Book a Table</a>
       <a href="#visit">Visit Us</a>
     </nav>
+
   </header>
 
   <section class="hero">
@@ -76,6 +78,25 @@
   <script src="script.js"></script>
 </body>
 </html>
+  <section id="reserve" class="container order-box">
+    <h2>Reserve a Table</h2>
+    <form id="booking-form" class="booking-form">
+      <input type="text" id="guest-name" placeholder="Your Name" required>
+      <input type="email" id="guest-email" placeholder="Your Email" required>
+      <div class="form-row">
+        <input type="date" id="booking-date" required>
+        <input type="time" id="booking-time" min="07:00" max="16:30" required>
+        <select id="guest-count">
+          <option value="1">1 Person</option>
+          <option value="2" selected>2 People</option>
+          <option value="4">4 People</option>
+          <option value="6">6+ People</option>
+        </select>
+      </div>
+      <button type="submit" class="btn">Confirm Reservation</button>
+    </form>
+    <p id="booking-message" class="booking-msg"></p>
+  </section>
 
 <footer id="visit">
   <p>Open Daily: 06:30 – 16:30 | 45 Mackeurtan Ave, Durban North</p>
