@@ -1,1 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Brew & Bean Cafe</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <h1>Brew & Bean</h1>
+    <nav>
+      <a href="#menu">Menu</a>
+      <a href="#order">Order</a>
+      <a href="#visit">Visit Us</a>
+    </nav>
+  </header>
 
+  <section class="hero">
+    <h2>Freshly Roasted, Locally Crafted</h2>
+    <p>Start your morning with artisan coffee and warm pastries.</p>
+    <a href="#menu" class="btn">Explore Menu</a>
+  </section>
+
+  <section id="menu" class="container">
+    <h2>Our Menu</h2>
+    <div class="filter-buttons">
+      <button class="filter-btn active" data-category="all">All</button>
+      <button class="filter-btn" data-category="coffee">Coffee</button>
+      <button class="filter-btn" data-category="bakery">Bakery</button>
+    </div>
+
+    <div class="menu-grid">
+      <div class="menu-item" data-category="coffee">
+        <h3>Flat White</h3>
+        <p>Velvety microfoam poured over a double espresso shot.</p>
+        <span class="price">R38</span>
+        <button class="add-btn" data-name="Flat White" data-price="38">Add to Order</button>
+      </div>
+      <div class="menu-item" data-category="coffee">
+        <h3>Iced Caramel Latte</h3>
+        <p>Chilled espresso, milk, and house-made caramel syrup.</p>
+        <span class="price">R45</span>
+        <button class="add-btn" data-name="Iced Caramel Latte" data-price="45">Add to Order</button>
+      </div>
+      <div class="menu-item" data-category="bakery">
+        <h3>Butter Croissant</h3>
+        <p>Flaky, golden pastry baked fresh every morning.</p>
+        <span class="price">R32</span>
+        <button class="add-btn" data-name="Butter Croissant" data-price="32">Add to Order</button>
+      </div>
+      <div class="menu-item" data-category="bakery">
+        <h3>Blueberry Muffin</h3>
+        <p>Soft vanilla sponge loaded with fresh blueberries.</p>
+        <span class="price">R35</span>
+        <button class="add-btn" data-name="Blueberry Muffin" data-price="35">Add to Order</button>
+      </div>
+    </div>
+  </section>
+
+  <section id="order" class="container order-box">
+    <h2>Your Order Summary</h2>
+    <ul id="cart-items">
+      <li>No items added yet.</li>
+    </ul>
+    <p class="total">Total: R<span id="cart-total">0</span></p>
+    <button id="clear-cart" class="btn secondary">Clear Order</button>
+  </section>
+
+  <footer id="visit">
+    <p>Open Daily: 07:00 – 17:00 | 12 Coastal Road</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
