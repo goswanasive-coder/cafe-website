@@ -127,6 +127,34 @@ nav a {
   font-size: 1.2rem;
   font-weight: bold;
 }
+.booking-form {
+  display: flex;
+  flex-direction: column;
+  gap: 0.9rem;
+  margin-top: 1rem;
+}
+
+.form-row {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(140px, 1fr));
+  gap: 0.8rem;
+}
+
+.booking-form input,
+.booking-form select {
+  padding: 0.7rem;
+  border: 1px solid #d7ccc8;
+  border-radius: 5px;
+  font-size: 1rem;
+  background-color: #faf7f2;
+  color: #3e2723;
+}
+
+.booking-msg {
+  margin-top: 1rem;
+  font-weight: bold;
+  color: #2e7d32;
+}
 
 footer {
   text-align: center;
