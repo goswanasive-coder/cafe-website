@@ -58,3 +58,18 @@ function renderCart() {
 
   cartTotalEl.textContent = total;
 }
+// Table Reservation Handler
+const bookingForm = document.getElementById('booking-form');
+const bookingMsg = document.getElementById('booking-message');
+
+bookingForm.addEventListener('submit', (e) => {
+  e.preventDefault();
+  const name = document.getElementById('guest-name').value;
+  const date = document.getElementById('booking-date').value;
+  const time = document.getElementById('booking-time').value;
+  const guests = document.getElementById('guest-count').value;
+
+  bookingMsg.textContent = `Table reserved for ${name} (${guests} guests) on ${date} at ${time}. See you soon!`;
+  bookingForm.reset();
+});
+
